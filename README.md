@@ -1,33 +1,61 @@
 # Hi, I'm Valentin Massonnière — *TheVal*
 
-  **AI/Data & Robotics EngineerStudent** · Apprentice at **Iceberg Data Lab** and student at
-  **Efrei Paris**
+  **AI/Data & Robotics Engineer** · Looking for a permanent position in **Robotics & AI R&D**
 
   Passionate about building intelligent systems at the edge of robotics and AI.
-  Long-term goal: a **PhD in Robotics & AI** in the space domain.
+  Long-term goal: a **PhD in Robotics & AI**, in the space domain or in R&D.
+
+  Graduated in Data Engineering & AI from **Efrei Paris**, after an apprenticeship as a Data & AI Engineer at
+  **Iceberg Data Lab**. I'm a bit of a Swiss Army knife: electronics, soldering, 3D modeling and printing, and my own
+  homelab.
+
+  🌐 [portfolio.valentin-massonniere.ch](https://portfolio.valentin-massonniere.ch)
 
   ---
 
   ### Languages & Tools
 
   <p align="left">
-   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Rust.svg" width="48" />
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Rust.svg" width="48" title="Rust" />
     &nbsp;
-    <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/CPP.svg" width="48" />
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CPP.svg" width="48" title="C++" />
     &nbsp;
-    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="48" />
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="48" title="Python" />
     &nbsp;
-    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/ROS-Dark.svg" width="48" />
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/ROS-Dark.svg" width="48" title="ROS2" />
     &nbsp;
-    <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Arduino.svg" width="48" />
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Arduino.svg" width="48" title="Arduino" />
     &nbsp;
-    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NeoVim-Dark.svg" width="48" />
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Blender-Dark.svg" width="48" title="Blender" />
     &nbsp;
-    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" width="48" />
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NeoVim-Dark.svg" width="48" title="NeoVim" />
     &nbsp;
-    <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Docker.svg" width="48" />
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" width="48" title="Linux" />
     &nbsp;
-   <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Kubernetes.svg" width="48" />
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="48" title="Docker" />
+    &nbsp;
+    <img src="https://portfolio.valentin-massonniere.ch/assets/tech/fusion360-original.png" width="48" title="Fusion 360" />
+    &nbsp;
+    <img src="https://portfolio.valentin-massonniere.ch/assets/tech/bambulab.svg" width="48" title="Bambu Lab" />
+    &nbsp;
+    <img src="https://portfolio.valentin-massonniere.ch/assets/tech/claude-color.svg" width="48" title="Claude" />
+    &nbsp;
+  </p>
+
+  ### Homelab Stack
+
+  <p align="left">
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Kubernetes.svg" width="48" title="Kubernetes" />
+    &nbsp;
+    <img src="https://portfolio.valentin-massonniere.ch/assets/tech/Proxmox-Dark.svg" width="48" title="Proxmox" />
+    &nbsp;
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Cloudflare-Dark.svg" width="48" title="Cloudflare" />
+    &nbsp;
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Prometheus.svg" width="48" title="Prometheus" />
+    &nbsp;
+    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Grafana-Dark.svg" width="48" title="Grafana" />
+    &nbsp;
+    <img src="https://portfolio.valentin-massonniere.ch/assets/tech/Aster-Dark.svg" width="48" title="Aster" />
     &nbsp;
   </p>
 
@@ -88,14 +116,15 @@
 
   ### Notable Projects
 
-  - [**DeepSight-Nebula**](https://github.com/TheValll/DeepSight-Nebula) — R&D project in Robotics & AI, foundation of
-  my research toward a PhD in robotics and AI.
+  - [**SpiderBob**](https://github.com/TheValll/spiderbob) — Autonomous hexapod robot designed from scratch: 18 Dynamixel
+  servos, a RealSense depth camera, a 360° LiDAR and a Jetson running ROS 2. From the CAD and custom power PCB to
+  locomotion and perception.
+  - [**DeepSight-Nebula**](https://github.com/TheValll/DeepSight-Nebula) — An educational Arduino robot turned into a
+  real-time platform: firmware rewritten from scratch on ESP32 in Rust, then control and perception with ROS 2.
+  - **Homelab & Aster** — My own homelab: a Proxmox cluster running Kubernetes (K3s), a NAS, self-hosted Gitea with
+  CI/CD, Prometheus/Grafana monitoring and a Cloudflare Tunnel, all run from Aster, the live admin dashboard I built.
   - [**RocketLeague SoundBoard Plugin**](https://github.com/TheValll/RocketLeague_SoundBoard_BakkesModPlugin) —
   First-ever BakkesMod plugin enabling fully custom soundboards with dynamic in-game events. The crossbar event concept
   is original.
-  - [**osu! Custom Key Overlay**](https://github.com/TheValll/osu_custom_key_overlay) — Customizable key overlay for
-  osu!, built for OBS streaming.
-  - [**ROS 2 Template**](https://github.com/TheValll/ros2) — Clean and reusable ROS 2 project template to kickstart
-  robotics development.
 
   <br />
