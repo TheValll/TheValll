@@ -1,6 +1,6 @@
 # Hi, I'm Valentin Massonnière — *TheVal*
 
-  **AI/Data & Robotics Engineer** · Looking for a permanent position in **Robotics & AI R&D**
+  **Robotics & AI R&D Engineer | Data Scientist** · Looking for a permanent position in **Robotics & AI R&D**
 
   Passionate about building intelligent systems at the edge of robotics and AI.
   Long-term goal: a **PhD in Robotics & AI**, in the space domain or in R&D.
