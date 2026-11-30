@@ -9,8 +9,6 @@
   **Iceberg Data Lab**. I'm a bit of a Swiss Army knife: electronics, soldering, 3D modeling and printing, and my own
   homelab.
 
-  🌐 [portfolio.valentin-massonniere.ch](https://portfolio.valentin-massonniere.ch)
-
   ---
 
   ### Languages & Tools
